@@ -1,0 +1,31 @@
+{
+  "float": [
+    {
+      "name": "page_text_font_size",
+      "value": "50fp"
+    },
+    { "name": "text_title_size", "value": "22fp" },
+    { "name": "text_normal_size", "value": "16fp" },
+    { "name": "text_small_size", "value": "12fp" },
+    { "name": "text_large_size", "value": "20fp" },
+
+    { "name": "margin_small", "value": "5vp" },
+    { "name": "margin_normal", "value": "10vp" },
+    { "name": "margin_large", "value": "15vp" },
+    { "name": "margin_xlarge", "value": "20vp" },
+
+    { "name": "icon_size", "value": "24vp" },
+    { "name": "button_width", "value": "80vp" },
+    { "name": "button_height", "value": "40vp" },
+
+    { "name": "text_indent", "value": "32vp" },
+    { "name": "border_radius_small", "value": "5vp" },
+    { "name": "border_radius_normal", "value": "10vp" },
+    { "name": "border_radius_large", "value": "20vp" },
+
+    { "name": "shadow_radius", "value": "10vp" },
+    { "name": "line_height", "value": "1.5" },
+
+    { "name": "navigation_bar_height", "value": "40vp"}
+  ]
+}

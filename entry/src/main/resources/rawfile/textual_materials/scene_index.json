@@ -1,0 +1,51 @@
+{
+  "base_path" : "textual_materials/",
+  "not_found" : {
+    "file": "other.json",
+    "key": "not_found"
+  },
+  "战斗": {
+    "file": "battle.json",
+    "key": "战斗"
+  },
+  "蒙德城": {
+    "file": "city.json",
+    "key": "蒙德城"
+  },
+  "狮鹫门": {
+    "file": "architecture.json",
+    "key": "狮鹫门"
+  },
+  "蒙德市集": {
+    "file": "architecture.json",
+    "key": "蒙德市集"
+  },
+  "冒险家协会":{
+    "file": "architecture.json",
+    "key": "冒险家协会"
+  },
+  "自由之风":{
+    "file": "architecture.json",
+    "key": "自由之风"
+  },
+  "猎鹿人酒馆":{
+    "file": "architecture.json",
+    "key": "猎鹿人酒馆"
+  },
+  "炼金合成台":{
+    "file": "architecture.json",
+    "key": "炼金合成台"
+  },
+  "杂货铺":{
+    "file": "architecture.json",
+    "key": "杂货铺"
+  },
+  "西风守望大桥": {
+    "file": "suburbs.json",
+    "key": "西风守望大桥"
+  },
+  "风起地": {
+    "file": "suburbs.json",
+    "key": "风起地"
+  }
+}

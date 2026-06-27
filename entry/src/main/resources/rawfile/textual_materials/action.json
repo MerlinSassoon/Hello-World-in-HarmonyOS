@@ -1,0 +1,12 @@
+{
+  "free": [""],
+  "scene": ["来到了"],
+  "combat": ["攻击了"],
+  "handShape": ["已选定手型"],
+  "heartCard": ["已选定心牌"],
+  "compare": [" VS "],
+  "frameRoundStart": ["============"],
+  "frameRoundEnd": ["============"],
+  "showScore": ["的得分是："],
+  "afterCombat": ["击败了"]
+}

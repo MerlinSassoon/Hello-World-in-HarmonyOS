@@ -1,0 +1,24 @@
+{
+  "color": [
+    { "name": "start_window_background", "value": "#F8F4E8"},
+    { "name": "normal_background", "value": "#F8F4E8"},
+    { "name": "normal_background_opacity", "value": "#80F8F4E8"},
+
+    { "name": "button_background", "value": "#F5F5F5"},
+    { "name": "button_text_color", "value": "#424242"},
+
+    { "name": "main_text_color", "value": "#333333"},
+
+    { "name": "Hydro", "value": "#2D9BFF"},
+    { "name": "Cyro", "value": "#9AD3FF"},
+    { "name": "Dendro", "value": "#7BCF6D"},
+    { "name": "Pyro", "value": "#FF5E35"},
+    { "name": "Electro", "value": "#B25CD4"},
+    { "name": "Anemo", "value": "#4EC1A6"},
+    { "name": "Geo", "value": "#FFD35C"},
+    { "name": "Physical", "value": "#F39000"},
+
+    { "name": "UI_icon_color", "value": "#4A4A4A"},
+    { "name": "floating_shadow_color", "value": "#1AEADEB8"}
+  ]
+}

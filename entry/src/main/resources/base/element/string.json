@@ -1,0 +1,36 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    { "name": "app_name", "value": "文字游戏" },
+    { "name": "button_confirm", "value": "确定" },
+    { "name": "button_cancel", "value": "取消" },
+    { "name": "button_back", "value": "返回" },
+    { "name": "button_forward", "value": "前进" },
+
+    { "name": "combat_start", "value": "战斗开始！" },
+    { "name": "combat_win", "value": "胜利！" },
+    { "name": "combat_lose", "value": "失败..." },
+    { "name": "combat_draw", "value": "平局" },
+
+    { "name": "card_true", "value": "真" },
+    { "name": "card_false", "value": "假" },
+
+    { "name": "handshape_scissors", "value": "剪刀" },
+    { "name": "handshape_rock", "value": "石头" },
+    { "name": "handshape_paper", "value": "布" },
+
+    { "name": "loading_text", "value": "加载中..." },
+    { "name": "error_default", "value": "前面的区域，以后再来探索吧！" }
+  ]
+}

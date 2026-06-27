@@ -1,0 +1,47 @@
+{
+  "base_path" : "textual_materials/",
+  "rule": {
+    "file": "battle.json",
+    "key": "战斗规则"
+  },
+  "free": {
+    "file": "action.json",
+    "key": "free"
+  },
+  "scene": {
+    "file": "action.json",
+    "key": "scene"
+  },
+  "combat": {
+    "file": "action.json",
+    "key": "combat"
+  },
+  "handShape": {
+    "file": "action.json",
+    "key": "handShape"
+  },
+  "heartCard": {
+    "file": "action.json",
+    "key": "heartCard"
+  },
+  "compare": {
+    "file": "action.json",
+    "key": "compare"
+  },
+  "frameRoundStart": {
+    "file": "action.json",
+    "key": "frameRoundStart"
+  },
+  "frameRoundEnd": {
+    "file": "action.json",
+    "key": "frameRoundEnd"
+  },
+  "showScore": {
+    "file": "action.json",
+    "key": "showScore"
+  },
+  "afterCombat": {
+    "file": "action.json",
+    "key": "afterCombat"
+  }
+}
