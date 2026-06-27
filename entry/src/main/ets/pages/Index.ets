@@ -89,7 +89,7 @@ struct Index {
   }
 
   async onCombatEnd(winner: string, loser: string): Promise<void> {
-    if (!this.sceneData) return;  // 防御性检查
+    if (!this.sceneData) return;  //防御性检查
 
     this.isCombatMode = false;
     if (this.sceneData){
